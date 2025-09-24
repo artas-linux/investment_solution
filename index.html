@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>InvestPro - Empower Your Investments</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 </head>
 <body>
     <header>
@@ -14,8 +15,8 @@
                 <ul>
                     <li><a href="#">Home</a></li>
                     <li><a href="#">Products</a></li>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Contact</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact-placeholder" id="contact-link">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -23,34 +24,46 @@
 
     <main>
         <section class="hero">
+            <div id="hero-animation-container"></div>
             <div class="container">
-                <h1>Empower Your Investments Digitally</h1>
+                <h1>Empower Your Investments Digitally 🚀</h1>
                 <p>Discover our range of digital solutions to grow your portfolio.</p>
                 <a href="#" class="cta-button">Get Started</a>
             </div>
         </section>
 
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About Us ℹ️</h2>
+                <p>InvestPro is a leading provider of digital investment solutions. Our mission is to empower investors with the tools and insights they need to succeed in the digital age.</p>
+                <p><strong>CEO:</strong> Saji Anil</p>
+            </div>
+        </section>
+
         <section class="products">
             <div class="container">
+                <h2 class="section-title">Our Products 📈</h2>
                 <div class="product-grid">
                     <div class="product-card">
-                        <h3 class="product-title">Starter Pack</h3>
+                        <h3 class="product-title">Starter Pack 🔰</h3>
                         <p>Ideal for beginners, this pack offers a balanced entry into the digital investment world.</p>
                         <a href="#" class="buy-button">Buy Now</a>
                     </div>
                     <div class="product-card">
-                        <h3 class="product-title">Growth Engine</h3>
+                        <h3 class="product-title">Growth Engine 💹</h3>
                         <p>Accelerate your portfolio's growth with our advanced analytics and AI-driven strategies.</p>
                         <a href="#" class="buy-button">Buy Now</a>
                     </div>
                     <div class="product-card">
-                        <h3 class="product-title">Pro Trader</h3>
+                        <h3 class="product-title">Pro Trader 💼</h3>
                         <p>For the serious investor, this package provides premium tools and dedicated support.</p>
                         <a href="#" class="buy-button">Buy Now</a>
                     </div>
                 </div>
             </div>
         </section>
+
+        <div id="contact-placeholder"></div>
     </main>
 
     <footer>
@@ -63,5 +76,6 @@
             <p>&copy; 2025 InvestPro. All Rights Reserved.</p>
         </div>
     </footer>
+    <script src="js/main.js"></script>
 </body>
 </html>
