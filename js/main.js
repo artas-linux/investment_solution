@@ -1,21 +1,4 @@
 document.addEventListener('DOMContentLoaded', function() {
-    const contactLink = document.getElementById('contact-link');
-    const contactPlaceholder = document.getElementById('contact-placeholder');
-
-    if (contactLink && contactPlaceholder) {
-        contactLink.addEventListener('click', function(event) {
-            event.preventDefault();
-            
-            fetch('components/contact.html')
-                .then(response => response.text())
-                .then(data => {
-                    contactPlaceholder.innerHTML = data;
-                    contactPlaceholder.scrollIntoView({ behavior: 'smooth' });
-                })
-                .catch(error => console.error('Error loading contact form:', error));
-        });
-    }
-
     // Three.js animation
     const container = document.getElementById('hero-animation-container');
     if (container) {
